@@ -1,94 +1,125 @@
-## 🧩 Project Overview
+# ♟️ Python Chess AI GUI
 
-**Python Chess AI GUI** is a fully interactive chess game built using **Python’s Tkinter library**.  
-It features a **smart computer opponent** powered by the **Minimax algorithm** with **Alpha-Beta pruning**, offering a realistic, human-like challenge.
+A fully interactive chess game built with **Python & Tkinter**, featuring a smart AI opponent powered by **Minimax with Alpha-Beta Pruning**.
 
-This project is designed for both **fun gameplay** and **academic learning**, showcasing how **artificial intelligence** and **graphical user interfaces** can be combined into a single cohesive application.
+> Designed for fun gameplay, academic learning, and portfolio showcases — no external libraries required.
 
 ---
 
 ## 🚀 Features
 
-✅ **Full Chess Rules** – Castling, En Passant, Pawn Promotion, Check & Checkmate detection  
-✅ **AI Opponent** – Implements Minimax with Alpha-Beta pruning for smart move selection  
-✅ **Human vs Human / Human vs AI** modes  
-✅ **Undo & Hint System** – Learn chess strategy interactively  
-✅ **Move Highlighting** – Visual indicators for legal moves and last move  
-✅ **Simple, Lightweight GUI** – Built entirely in Tkinter, no external libraries required  
-✅ **Clean Object-Oriented Design** – Clear class separation for logic and GUI  
-✅ **Cross-Platform** – Works on Windows, macOS, and Linux  
+| Feature | Details |
+|---|---|
+| ✅ Full Chess Rules | Castling, En Passant, Pawn Promotion, Check & Checkmate |
+| ✅ AI Opponent | Minimax algorithm with Alpha-Beta pruning |
+| ✅ Chess Clocks | 10-minute countdown per player with visual alerts |
+| ✅ Two Game Modes | Human vs Human / Human vs AI |
+| ✅ Undo & Hint | Learn strategy interactively |
+| ✅ Move Highlighting | Legal moves and last move highlighted visually |
+| ✅ Promotion Dialog | Choose Queen, Rook, Bishop, or Knight on promotion |
+| ✅ Lightweight | Built entirely in Tkinter — zero external dependencies |
+| ✅ Cross-Platform | Works on Windows, macOS, and Linux |
 
 ---
 
 ## 🧠 Technologies Used
 
 | Component | Description |
-|------------|-------------|
+|---|---|
 | **Language** | Python 3.x |
-| **GUI Framework** | Tkinter |
+| **GUI Framework** | Tkinter (standard library) |
 | **AI Algorithm** | Minimax with Alpha-Beta Pruning |
-| **Programming Paradigm** | Object-Oriented & Event-Driven |
-| **Logic Components** | Move generation, evaluation, check detection, state tracking |
+| **Paradigm** | Object-Oriented & Event-Driven Programming |
+| **Logic** | Move generation, check detection, state tracking |
 
+---
 
-Choose Human vs Human or Human vs AI
+## 📂 Project Structure
 
-Click on a piece to view legal moves
-
-Click again to make a move
-
-Use Undo or Hint anytime
-
-🧾 Project Objective
-The main goal of this project is to demonstrate how AI decision-making algorithms can be implemented in real-world games using Python GUI frameworks.
-It combines:
-
-Logical thinking (chess mechanics)
-
-AI techniques (minimax + pruning)
-
-GUI programming (Tkinter events and updates)
-
-This makes it an excellent project for academic submission, portfolio showcases, or AI learning demonstrations.
-
-📊 Project Structure
-bash
-Copy code
+```
 python-chess-ai-gui/
 │
-├── CHESS.py             # Main source code
-├── README.md            # Project documentation
+├── CHESS.py        # Main source — game logic, AI engine, and GUI
+└── README.md       # Project documentation
+```
+
+---
+
+## ▶️ Getting Started
+
+**Requirements:** Python 3.x (Tkinter is included by default)
 
 
-🎮 Game Modes
-🧍 Human vs Human
-Play locally with a friend — perfect for casual chess sessions.
+## 🎮 How to Play
 
-🤖 Human vs AI
-Challenge the built-in AI that uses Minimax logic to simulate human-like play.
+1. Launch the game — a dialog will prompt you to choose a mode
+2. **Click a piece** to see its legal moves highlighted in green
+3. **Click a destination** to make the move
+4. Use the **Undo** button to take back a move
+5. Use the **Hint** button to get an AI-suggested move
+6. Pawns reaching the back rank trigger a **promotion dialog**
+7. Each player has **10 minutes** on the clock — time out = loss
 
+---
 
-💡 Learning Outcomes
-By studying and building this project, you’ll gain hands-on experience in:
+## 🎯 Game Modes
 
-AI Search Algorithms
+### 🧍 Human vs Human
+Play locally with a friend. Both sides are controlled by mouse clicks.
 
-Game Theory
+### 🤖 Human vs AI
+You play White; the AI plays Black using Minimax search with Alpha-Beta pruning to select the strongest available move.
 
-Python GUI Development
+---
 
-Object-Oriented Programming
+## 🧩 How the AI Works
 
-Problem Solving & Debugging
+The AI uses the **Minimax algorithm** — it simulates all possible moves several turns ahead and picks the move that minimises the opponent's best outcome.
 
-👨‍💻 Author
-Pritam Bardhan
+**Alpha-Beta pruning** cuts off branches that can't influence the final decision, making the search significantly faster without sacrificing move quality.
 
+**Board evaluation** is based on material count using standard piece values:
 
-🪪 License
-This project is licensed under the MIT License – feel free to use, modify, and distribute it with proper credit.
+| Piece | Value |
+|---|---|
+| Pawn | 100 |
+| Knight | 320 |
+| Bishop | 330 |
+| Rook | 500 |
+| Queen | 900 |
+| King | 20,000 |
 
+---
+
+## 💡 Learning Outcomes
+
+This project is an excellent hands-on demonstration of:
+
+- **AI Search Algorithms** — Minimax, Alpha-Beta pruning
+- **Game Theory** — zero-sum games, evaluation functions
+- **Python GUI Development** — Tkinter events, widget layout, dialogs
+- **Object-Oriented Programming** — clean separation of game logic and UI
+- **Problem Solving** — state management, legal move generation, edge cases
+
+---
+
+## 👨‍💻 Author
+
+**Pritam Bardhan**
+
+---
+
+## 🪪 License
+
+This project is licensed under the **MIT License** — free to use, modify, and distribute with proper credit.
+
+```
 MIT License © 2025 Pritam Bardhan
-⭐ Support & Contribution
-If you like this project, please ⭐ star this repository on GitHub.
-Contributions, suggestions, and forks are always welcome!
+```
+
+---
+
+## ⭐ Support & Contribution
+
+If you find this project useful, please **star the repository** on GitHub!  
+Contributions, suggestions, and forks are always welcome.
